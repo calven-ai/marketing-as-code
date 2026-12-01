@@ -6,6 +6,17 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+- Iterable in `integrations/catalog/marketing-automation.json` is re-checked
+  against `@iterable/mcp` 1.9.1 (2026-11-06) and pinned to it. The entry now
+  records the server's own switch (`ITERABLE_ENABLE_WRITES`, off unless set to
+  `true`) as its read-only switch, and lists the 76 tools the package's
+  TOOLS.md marks as needing writes. Wiring Iterable therefore denies those
+  tools one by one instead of the whole `mcp__iterable` server, so agents can
+  read campaigns, templates, journeys and experiment metrics out of the box.
+  The caveats say what `--allow-writes` still leaves to the environment, and
+  that user and event reads need `ITERABLE_USER_PII=true`. The capabilities
+  gain `experiments` (13 tools, new in 1.9).
+
 - `report-refresh`, the 35th product marketing skill: updates a previous
   report (competitive landscape, deep dive, market or win/loss report)
   instead of rewriting it. It returns a redline of kept, changed, added and
