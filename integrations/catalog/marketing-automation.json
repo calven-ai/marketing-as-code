@@ -351,6 +351,7 @@
         "Lifting the deny with --allow-writes is not enough on its own: set ITERABLE_ENABLE_WRITES=true (and ITERABLE_ENABLE_SENDS=true to send, schedule or trigger) in the environment. A key stored with `keys add --advanced` carries its own permissions, and those win over the environment",
         "Tools that read user profiles and events need ITERABLE_USER_PII=true; leave it off unless a skill needs person-level data",
         "Beta and open source; Iterable says it may change or be discontinued",
+        "Iterable announced a hosted MCP server on 2026-11-12 (OAuth per user, admin-set read-only or read/write), trial through account representatives only and no public URL yet; this entry wires the local package until the hosted one is documented",
         "The package prefers keys managed by `npx @iterable/mcp keys add` (stored in the OS keychain); ITERABLE_API_KEY in the environment is the documented alternative and the one wired here; ITERABLE_BASE_URL selects the EU endpoint"
       ],
       "routes": {
