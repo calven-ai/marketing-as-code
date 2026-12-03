@@ -60,7 +60,7 @@ Falls back to: generic.
 | Mailchimp | http `mandrill`: https://mandrillapp.com/mcp | bearer: `MANDRILL_API_KEY` | yes, tools unrecorded | yes | listing | 2026-09-04 |
 | ActiveCampaign | none | manual export | yes, tools unrecorded | no | listing | 2026-09-04 |
 | Brevo | http `brevo`: https://mcp.brevo.com/v1/brevo/mcp | bearer: `BREVO_MCP_TOKEN` | yes, tools unrecorded | yes | vendor | 2026-09-04 |
-| Iterable | stdio `iterable`: npx -y @iterable/mcp@1.8.1 | env: `ITERABLE_API_KEY` | yes, tools unrecorded | yes | vendor | 2026-09-04 |
+| Iterable | stdio `iterable`: npx -y @iterable/mcp@1.9.1 | env: `ITERABLE_API_KEY` | yes, 76 tools recorded; read-only switch | yes | vendor | 2026-12-01 |
 | Intercom | http `intercom`: https://mcp.intercom.com/mcp | oauth | yes, tools unrecorded | no | vendor | 2026-09-04 |
 | Resend | http `resend`: https://mcp.resend.com/mcp (+2 variants) | oauth | yes, tools unrecorded | no | vendor | 2026-09-04 |
 
