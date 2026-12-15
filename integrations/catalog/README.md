@@ -56,7 +56,7 @@ Falls back to: generic.
 | Marketo (Adobe) | http `marketo`: https://marketo-mcp.adobe.io/mcp | header: `MARKETO_CLIENT_ID`, `MARKETO_CLIENT_SECRET`, `MARKETO_MUNCHKIN_ID` | yes, tools unrecorded | yes | vendor | 2026-11-15 |
 | Customer.io | http `customerio`: https://mcp.customer.io/mcp (+1 variant) | oauth | yes, tools unrecorded | no | listing | 2026-09-04 |
 | Braze | http `braze`: https://mcp.braze.com/mcp (+1 variant) | oauth | yes, tools unrecorded | no | vendor | 2026-09-04 |
-| Klaviyo | http `klaviyo`: https://mcp.klaviyo.com/mcp (+1 variant) | oauth | yes, tools unrecorded; read-only switch | no | vendor | 2026-09-04 |
+| Klaviyo | http `klaviyo`: https://mcp.klaviyo.com/mcp (+1 variant) | oauth | yes, 177 tools recorded; read-only switch | no | vendor | 2026-12-15 |
 | Mailchimp | http `mandrill`: https://mandrillapp.com/mcp | bearer: `MANDRILL_API_KEY` | yes, tools unrecorded | yes | listing | 2026-09-04 |
 | ActiveCampaign | none | manual export | yes, tools unrecorded | no | listing | 2026-09-04 |
 | Brevo | http `brevo`: https://mcp.brevo.com/v1/brevo/mcp | bearer: `BREVO_MCP_TOKEN` | yes, tools unrecorded | yes | vendor | 2026-09-04 |

@@ -6,6 +6,16 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+- Klaviyo in `integrations/catalog/marketing-automation.json` is re-checked
+  against Klaviyo's Available tools page (updated 2026-12-03). The entry now
+  lists the 177 tools that page does not mark read-only, so wiring Klaviyo
+  denies those one by one instead of the whole `mcp__klaviyo` server, and
+  agents can read campaign and flow reports, segments and metrics out of the
+  box on the default remote route. The caveats now name the remote server's
+  own switches (`read-only=true`, `disable-tools-with-user-generated-content=true`,
+  `core-tools-only=true`, `beta=true`). The capabilities gain `templates` and
+  `forms`.
+
 - Iterable in `integrations/catalog/marketing-automation.json` is re-checked
   against `@iterable/mcp` 1.9.1 (2026-11-06) and pinned to it. The entry now
   records the server's own switch (`ITERABLE_ENABLE_WRITES`, off unless set to
