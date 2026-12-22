@@ -4,7 +4,7 @@ Routes (from `integrations/catalog/ads.json`): the local stdio server
 `googleads` (`google-ads-mcp`, pinned to a commit; Application Default
 Credentials plus `GOOGLE_ADS_DEVELOPER_TOKEN`; a service-account JSON makes
 it headless), or a stdlib script posting GAQL to
-`googleads.googleapis.com/v19/customers/<id>/googleAds:searchStream` (copy
+`googleads.googleapis.com/v26/customers/<id>/googleAds:searchStream` (copy
 `scripts/seo_snapshot.py`). The server is read-only by design: `search`
 (GAQL), `list_accessible_customers`, `get_resource_metadata`.
 
