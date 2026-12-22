@@ -42,7 +42,7 @@
           }
         ],
         "cli": {"tool": "gcloud", "install": "https://cloud.google.com/sdk/docs/install", "notes": "auth only; there is no Google Ads reporting CLI, so schedules use a script"},
-        "script": {"path": null, "env": ["GOOGLE_APPLICATION_CREDENTIALS", "GOOGLE_ADS_DEVELOPER_TOKEN", "GOOGLE_ADS_CUSTOMER_ID"], "notes": "copy scripts/seo_snapshot.py; a service account with a developer token posts GAQL to googleads.googleapis.com/v19/customers/{id}/googleAds:searchStream for the weekly spend snapshot"}
+        "script": {"path": null, "env": ["GOOGLE_APPLICATION_CREDENTIALS", "GOOGLE_ADS_DEVELOPER_TOKEN", "GOOGLE_ADS_CUSTOMER_ID"], "notes": "copy scripts/seo_snapshot.py; a service account with a developer token posts GAQL to googleads.googleapis.com/v26/customers/{id}/googleAds:searchStream for the weekly spend snapshot"}
       }
     },
     {
