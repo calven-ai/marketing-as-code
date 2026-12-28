@@ -283,6 +283,7 @@
         "Publishing and scheduling post to connected X, LinkedIn, Instagram, Threads and YouTube accounts; a scheduled post is a publication, so humans decide",
         "The hosted server at https://app.autoposting.ai/mcp uses OAuth (scopes read and write per its protected-resource metadata) and needs one interactive grant; do not assume unattended renewal",
         "The stdio route runs the MIT-licensed CLI with an API key and starts headless; the Autoposting service behind it is a paid SaaS and is not self-hostable",
+        "The CLI pin does not freeze its code: 0.5.6 depends on `@autoposting.ai/sdk` at `*`, so each npx run takes the newest SDK release",
         "Proposed by the Autoposting team. No authenticated runtime test was run for this entry; tool names, quotas and scopes come from the vendor README and metadata"
       ],
       "routes": {
