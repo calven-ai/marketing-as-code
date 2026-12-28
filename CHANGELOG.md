@@ -6,6 +6,13 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+- Autoposting joins `integrations/catalog/social.json` as a vendor-checked
+  entry (2026-12-26). It records two routes: the hosted OAuth server at
+  `app.autoposting.ai/mcp` (scopes read and write, one browser grant) and the
+  stdio server from the MIT CLI `@autoposting.ai/cli` 0.5.6 with
+  `AUTOPOSTING_API_KEY`. Write tool names are not yet recorded, so wiring it
+  denies the whole `mcp__autoposting` server. Proposed by the Autoposting team.
+
 - Klaviyo in `integrations/catalog/marketing-automation.json` is re-checked
   against Klaviyo's Available tools page (updated 2026-12-03). The entry now
   lists the 177 tools that page does not mark read-only, so wiring Klaviyo
