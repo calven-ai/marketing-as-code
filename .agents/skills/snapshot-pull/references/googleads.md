@@ -8,6 +8,11 @@ it headless), or a stdlib script posting GAQL to
 `scripts/seo_snapshot.py`). The server is read-only by design: `search`
 (GAQL), `list_accessible_customers`, `get_resource_metadata`.
 
+Google retires each API version about a year after release (`v26` runs
+until November 2027), so a new script takes the newest version from the
+[sunset dates](https://developers.google.com/google-ads/api/docs/sunset-dates)
+and an existing one is bumped before its version's sunset.
+
 ## Calls per snapshot
 
 Start with `list_accessible_customers` when the customer id is not in the
