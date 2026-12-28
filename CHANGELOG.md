@@ -6,6 +6,13 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+- Autoposting joins `integrations/catalog/social.json` as a vendor-checked
+  entry (2026-12-26). It records two routes: the hosted OAuth server at
+  `app.autoposting.ai/mcp` (scopes read and write, one browser grant) and the
+  stdio server from the MIT CLI `@autoposting.ai/cli` 0.5.6 with
+  `AUTOPOSTING_API_KEY`. Write tool names are not yet recorded, so wiring it
+  denies the whole `mcp__autoposting` server. Proposed by the Autoposting team.
+
 - Iterable in `integrations/catalog/marketing-automation.json` is re-checked
   against `@iterable/mcp` 1.9.1 (2026-11-06) and pinned to it. The entry now
   records the server's own switch (`ITERABLE_ENABLE_WRITES`, off unless set to

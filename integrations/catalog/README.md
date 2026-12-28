@@ -164,6 +164,7 @@ Falls back to: generic, scraping-search.
 | Taplio | http `taplio`: https://mcp.taplio.com/mcp | oauth | yes, tools unrecorded | no | listing | 2026-09-04 |
 | LinkedIn (organic pages and profiles) | none | manual export | no | no | listing | 2026-09-04 |
 | Ayrshare | none | manual export | yes, tools unrecorded | no | vendor | 2026-09-04 |
+| Autoposting | http `autoposting`: https://app.autoposting.ai/mcp (+1 variant); CLI `ap` | oauth | yes, tools unrecorded | no | vendor | 2026-12-26 |
 
 ### cms
 
