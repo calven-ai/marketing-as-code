@@ -62,7 +62,7 @@ Falls back to: generic.
 | Brevo | http `brevo`: https://mcp.brevo.com/v1/brevo/mcp | bearer: `BREVO_MCP_TOKEN` | yes, tools unrecorded | yes | vendor | 2026-09-04 |
 | Iterable | stdio `iterable`: npx -y @iterable/mcp@1.9.1 | env: `ITERABLE_API_KEY` | yes, 76 tools recorded; read-only switch | yes | vendor | 2026-12-01 |
 | Intercom | http `intercom`: https://mcp.intercom.com/mcp | oauth | yes, tools unrecorded | no | vendor | 2026-09-04 |
-| Resend | http `resend`: https://mcp.resend.com/mcp (+2 variants) | oauth | yes, tools unrecorded | no | vendor | 2026-09-04 |
+| Resend | http `resend`: https://mcp.resend.com/mcp (+2 variants) | oauth | yes, 86 tools recorded | no | vendor | 2027-01-01 |
 
 ### transcripts
 

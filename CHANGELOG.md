@@ -6,6 +6,17 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+- Resend in `integrations/catalog/marketing-automation.json` is re-checked
+  against resend-mcp 2.41.0, whose tools carry MCP `readOnlyHint`
+  annotations. The entry now lists the 86 tools not marked read-only
+  (including `submit-feedback`, which messages the Resend team), so wiring
+  Resend denies those one by one and the 59 read tools work out of the box.
+  Resend's hosted server runs the same code, so the list covers all three
+  routes. The local pin moves from 2.18.0 to 2.41.0, the token note no longer
+  suggests a read-only key (Resend keys are `full_access` or
+  `sending_access`, and only the first can read), and `segments`,
+  `templates` and `automations` replace the retired `audiences` capability.
+
 - Autoposting joins `integrations/catalog/social.json` as a vendor-checked
   entry (2026-12-26). It records two routes: the hosted OAuth server at
   `app.autoposting.ai/mcp` (scopes read and write, one browser grant) and the
