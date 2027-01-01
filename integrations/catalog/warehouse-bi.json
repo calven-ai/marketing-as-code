@@ -347,7 +347,7 @@
     },
     {
       "id": "improvado",
-      "name": "Improvado MCP",
+      "name": "Improvado",
       "source": "improvado",
       "verified": "vendor",
       "checked": "2026-12-31",
@@ -363,7 +363,8 @@
       "caveats": [
         "Use ai.improvado.io for accounts created there, report.improvado.io for standard accounts, or the organization-specific domain with the same path.",
         "The server can write within workspace permissions. The complete write-tool list has not been verified, so the default wiring denies the whole server.",
-        "The endpoint returned an OAuth challenge. An authenticated tool list was not tested."
+        "The endpoint returned an OAuth challenge. An authenticated tool list was not tested.",
+        "The documented endpoint uses an /experimental/ path and may change. Check the setup guide if sign-in fails."
       ],
       "routes": {
         "mcp": [
