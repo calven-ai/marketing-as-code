@@ -344,6 +344,51 @@
         "Acquired by Fivetran in 2025; no MCP server found. Read the synced data in the destination tool instead."
       ],
       "routes": {"mcp": [], "cli": null, "script": null}
+    },
+    {
+      "id": "improvado",
+      "name": "Improvado",
+      "source": "improvado",
+      "verified": "vendor",
+      "checked": "2026-12-31",
+      "source_url": "https://improvado.io/docs-section-topic/improvado-mcp",
+      "capabilities": [
+        "query connected advertising, web analytics and CRM data",
+        "compare campaign spend and results",
+        "inspect and manage extracts within workspace permissions"
+      ],
+      "writes": true,
+      "write_tools": [],
+      "read_only_switch": null,
+      "caveats": [
+        "Use ai.improvado.io for accounts created there, report.improvado.io for standard accounts, or the organization-specific domain with the same path.",
+        "The server can write within workspace permissions. The complete write-tool list has not been verified, so the default wiring denies the whole server.",
+        "The endpoint returned an OAuth challenge. An authenticated tool list was not tested.",
+        "The documented endpoint uses an /experimental/ path and may change. Check the setup guide if sign-in fails."
+      ],
+      "routes": {
+        "mcp": [
+          {
+            "id": "oauth",
+            "default": true,
+            "server": "improvado",
+            "transport": "http",
+            "url": "https://ai.improvado.io/experimental/agent/api/mcp-customer/v1/invoke/",
+            "headers": {},
+            "auth": {
+              "model": "oauth",
+              "env": [],
+              "where": "browser sign-in on the Improvado account domain"
+            },
+            "headless": false,
+            "oauth_scopes": [
+              "mcp:customer"
+            ]
+          }
+        ],
+        "cli": null,
+        "script": null
+      }
     }
   ]
 }

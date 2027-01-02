@@ -373,6 +373,7 @@ Falls back to: generic.
 | RudderStack | http `rudderstack`: https://mcp.rudderstack.com/mcp | oauth | yes, tools unrecorded | no | listing | 2026-09-04 |
 | Hightouch | none | manual export | no | no | vendor | 2026-09-04 |
 | Census | none | manual export | no | no | listing | 2026-09-04 |
+| Improvado | http `improvado`: https://ai.improvado.io/experimental/agent/api/mcp-customer/v1/invoke/ | oauth | yes, tools unrecorded | no | vendor | 2026-12-31 |
 
 ### billing
 
